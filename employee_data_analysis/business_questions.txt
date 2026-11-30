@@ -1,0 +1,9 @@
+1. Which department has the highest employee attrition?
+
+2. Does overtime affect employee attrition?
+
+3. Which job role has the highest employee attrition?
+
+4. Does monthly income affect employee job satisfaction?
+
+5. Does work-life balance influence employee attrition?
